@@ -1,4 +1,4 @@
-# STATIC — Arcade: World Error
+# 2D/3D Arcade: World Error
 
 > *"Some places don't want to be forgotten."*
 
