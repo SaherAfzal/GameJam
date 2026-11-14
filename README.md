@@ -110,8 +110,11 @@ Assets/
 <!-- Add team members and roles here -->
 | Name | Role |
 |---|---|
-| Saher Afzal | |
-| | |
+| Saher Afzal |Game Developer |
+| Khulood Aqeel | Game & level Designer|
+|Fathima Aqeel | Game Developer |
+| Zainab Mujeeb |System/UI programmer|
+| Zeba Mujeeb |Audio Tester |
 
 <!-- 📸 Optional: team photo from the jam -->
 <!-- ![Team](Docs/images/team.png) -->
