@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem; // new Input System (the project only allows this one)
 
 [RequireComponent(typeof(CharacterController))]
 public class PlayerController : MonoBehaviour
@@ -35,8 +36,10 @@ public class PlayerController : MonoBehaviour
         if (_grounded && _velocity.y < 0)
             _velocity.y = -2f;
 
-        float h = Input.GetAxis("Horizontal");
-        float v = Input.GetAxis("Vertical");
+        var kb = Keyboard.current;
+        if (kb == null) return;
+        float h = (kb.dKey.isPressed ? 1f : 0f) - (kb.aKey.isPressed ? 1f : 0f);
+        float v = (kb.wKey.isPressed ? 1f : 0f) - (kb.sKey.isPressed ? 1f : 0f);
 
         // Move relative to camera facing (ignore vertical tilt)
         Vector3 camForward = _cam.transform.forward;
@@ -52,7 +55,7 @@ public class PlayerController : MonoBehaviour
         if (move != Vector3.zero)
             transform.forward = Vector3.Slerp(transform.forward, move, 10f * Time.deltaTime);
 
-        if (Input.GetButtonDown("Jump") && _grounded)
+        if (kb.spaceKey.wasPressedThisFrame && _grounded)
             _velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
 
         _velocity.y += gravity * Time.deltaTime;
@@ -61,7 +64,7 @@ public class PlayerController : MonoBehaviour
 
     void HandleInteract()
     {
-        if (!Input.GetKeyDown(KeyCode.E)) return;
+        if (Keyboard.current == null || !Keyboard.current.eKey.wasPressedThisFrame) return;
 
         Collider[] hits = Physics.OverlapSphere(transform.position, interactRange, interactLayer);
         float bestDist = Mathf.Infinity;

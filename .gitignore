@@ -112,3 +112,15 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# --- Project-specific ---
+# Local scene/tarball backups (not needed in the repo)
+/[Bb]ackups/
+# Editor / tooling files
+.vscode/
+.idea/
+*.mcpb
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
