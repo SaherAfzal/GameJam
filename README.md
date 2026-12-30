@@ -20,7 +20,7 @@ Neither world can be solved alone. Get stuck inside the game? Pop out, change so
 
 ## 🎥 Gameplay Video
 
-[![Watch POP90 Gameplay](Assets/pop-screenshots/welcome.png?raw=true)](https://youtu.be/0E9F19tQ_uE)
+[![Watch POP90 Gameplay](Assets/pop-screenshots/POP90-Thumbnail.jpeg?raw=true)](https://youtu.be/0E9F19tQ_uE)
 
 *Click the image above to watch the full gameplay video on YouTube.*
 
