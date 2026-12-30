@@ -95,7 +95,7 @@ Assets/
 1. Install Git LFS (`git lfs install`) — art, audio and models are stored with LFS.
 2. Clone the repo:
    ```bash
-   git clone https://github.com/SaherAfzal/GameJam.git
+   git clone https://github.com/SaherAfzal/POP90.git
    ```
 3. Open the folder in Unity Hub with **Unity 6000.3.25f1** (or a newer 6.3 LTS).
 4. Open `Assets/Opening/Opening.unity` and press **Play**.
